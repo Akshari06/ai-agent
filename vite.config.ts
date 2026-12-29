@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Use relative asset paths so the built dist/ folder works when hosted
+    // under a GitHub Pages subpath (e.g. https://<user>.github.io/ai-agent/)
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
