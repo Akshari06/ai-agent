@@ -1,0 +1,6 @@
+{
+  "name": "AccessPath AI",
+  "description": "Intelligent Wheelchair-Accessible Grid Path Planning Agent using A* Search with Manhattan and Euclidean heuristics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
